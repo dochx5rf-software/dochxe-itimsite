@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOCHX | Etik Siber Güvenlik Çözümleri</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind Configuration for the purple theme -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dochx-purple-dark': '#4A009B', // Derin Mor
+                        'dochx-purple-light': '#8A2BE2', // Açık Mor (Ametist)
+                        'dochx-accent': '#FFD700', // Altın Sarısı Vurgu
+                        'dochx-background': '#121212', // Koyu Gri/Siyah Arkaplan
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Inter font import for a modern look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        /* Custom scrollbar for aesthetics */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: #8A2BE2;
+            border-radius: 20px;
+        }
+        body::-webkit-scrollbar-track {
+            background: #121212;
+        }
+
+        /* Hero section background gradient */
+        .hero-background {
+            background-image: linear-gradient(135deg, #4A009B 0%, #121212 100%);
+            /* Ensure text is readable over the gradient */
+            color: white;
+        }
+
+        /* Hover effect for service cards */
+        .card-hover:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(138, 43, 226, 0.4);
+        }
+    </style>
+</head>
+
+<body class="bg-dochx-background text-gray-100 font-sans">
+
+    <!-- Header / Navigation Bar -->
+    <header class="bg-dochx-background shadow-lg sticky top-0 z-50 border-b border-dochx-purple-light/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Brand Name -->
+            <a href="#home" class="text-3xl font-bold text-dochx-purple-light hover:text-dochx-accent transition duration-300">
+                DOCHX <span class="text-gray-300 text-sm align-super">/Ethical Sec.</span>
+            </a>
+            
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#misyon" class="text-gray-300 hover:text-dochx-accent transition duration-200 text-lg font-medium">Misyonumuz</a>
+                <a href="#hizmetler" class="text-gray-300 hover:text-dochx-accent transition duration-200 text-lg font-medium">Hizmetler</a>
+                <a href="#etik" class="text-gray-300 hover:text-dochx-accent transition duration-200 text-lg font-medium">Etik Kuralımız</a>
+                <a href="#iletisim" class="bg-dochx-purple-light text-white px-4 py-2 rounded-lg font-semibold hover:bg-dochx-purple-dark transition duration-300 shadow-lg shadow-dochx-purple-light/30">İletişim</a>
+            </nav>
+
+            <!-- Mobile Menu Button (Hamburger) - Not fully implemented for simplicity, but placed for design -->
+            <button class="md:hidden text-dochx-purple-light hover:text-dochx-accent focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Ana Bölüm (Hero Section) -->
+    <section id="home" class="hero-background min-h-screen flex items-center justify-center p-4">
+        <div class="max-w-4xl text-center">
+            <h1 class="text-6xl sm:text-7xl font-extrabold mb-4 leading-tight tracking-tight">
+                Dijital Güvenliğiniz <span class="text-dochx-accent">Etik Ellerle</span> Sağlam
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                DOCHX olarak, saldırgan bakış açısıyla kurumunuzun zafiyetlerini bulur, ancak gücümüzü sadece savunma için kullanırız.
+            </p>
+            <a href="#hizmetler" class="inline-block bg-dochx-purple-light text-white text-xl font-bold py-3 px-8 rounded-full shadow-2xl shadow-dochx-purple-light/50 hover:bg-dochx-purple-dark transform hover:scale-105 transition duration-300 ease-in-out">
+                Hizmetlerimizi Keşfedin
+            </a>
+        </div>
+    </section>
+
+    <!-- Misyonumuz (About/Mission) Section -->
+    <section id="misyon" class="py-16 md:py-24 bg-dochx-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-dochx-purple-light mb-4 border-b-2 border-dochx-accent/50 inline-block pb-1">
+                    Misyonumuz
+                </h2>
+                <p class="text-gray-400 text-xl max-w-3xl mx-auto">
+                    Güvenliğinizi en üst düzeyde tutmak için teknolojiyi etik bir kalkan olarak kullanıyoruz.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Misyon Kutusu 1 -->
+                <div class="bg-dochx-purple-dark/30 p-8 rounded-xl shadow-xl border border-dochx-purple-light/50 hover:border-dochx-accent transition duration-300">
+                    <div class="text-dochx-accent mb-4">
+                        <!-- Icon: Eye -->
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-3">Şeffaf Keşif</h3>
+                    <p class="text-gray-300">Sistemlerinizdeki her zafiyeti açıkça ve dürüstçe rapor eder, gizli ajanda olmadan çalışırız.</p>
+                </div>
+                
+                <!-- Misyon Kutusu 2 -->
+                <div class="bg-dochx-purple-dark/30 p-8 rounded-xl shadow-xl border border-dochx-purple-light/50 hover:border-dochx-accent transition duration-300">
+                    <div class="text-dochx-accent mb-4">
+                        <!-- Icon: Shield -->
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2c-3.111 0-5.994 1.144-8.033 3.016l1.378 1.379A9.956 9.956 0 0012 4c3.856 0 7.373 1.637 9.873 4.379l-1.378 1.378z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-3">Savunma Odaklılık</h3>
+                    <p class="text-gray-300">Tek hedefimiz, bulduğumuz her açığı kapatarak dijital varlıklarınızı koruma altına almaktır.</p>
+                </div>
+
+                <!-- Misyon Kutusu 3 -->
+                <div class="bg-dochx-purple-dark/30 p-8 rounded-xl shadow-xl border border-dochx-purple-light/50 hover:border-dochx-accent transition duration-300">
+                    <div class="text-dochx-accent mb-4">
+                        <!-- Icon: Code -->
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-3">Sürekli Gelişim</h3>
+                    <p class="text-gray-300">Siber tehditlere karşı daima bir adım önde olmak için kendimizi sürekli eğitiyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hizmetler (Services) Section -->
+    <section id="hizmetler" class="py-16 md:py-24 bg-dochx-purple-dark/10 border-t border-b border-dochx-purple-light/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-dochx-purple-light mb-4 border-b-2 border-dochx-accent/50 inline-block pb-1">
+                    Etik Sızma Testleri ve Çözümlerimiz
+                </h2>
+                <p class="text-gray-400 text-xl max-w-4xl mx-auto">
+                    Dijital altyapınızın dayanıklılığını test eden, etik kurallara tam bağlı kalarak sunduğumuz ana hizmetlerimiz.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Hizmet 1: Web Uygulaması Güvenliği -->
+                <div class="bg-dochx-background p-6 rounded-xl shadow-2xl border-2 border-dochx-purple-light/70 card-hover transition duration-300">
+                    <h3 class="text-2xl font-bold text-dochx-accent mb-2">Web Uygulaması Güvenliği</h3>
+                    <p class="text-gray-300 mb-4">OWASP Top 10 ve güncel saldırı vektörlerine karşı kapsamlı testler.</p>
+                    <ul class="text-gray-400 space-y-2 text-sm">
+                        <li>- XSS ve SQL Enjeksiyonu Tespiti</li>
+                        <li>- Kimlik Doğrulama Zafiyet Analizi</li>
+                        <li>- API Güvenlik Testleri</li>
+                    </ul>
+                </div>
+
+                <!-- Hizmet 2: Ağ ve Altyapı Sızma Testi -->
+                <div class="bg-dochx-background p-6 rounded-xl shadow-2xl border-2 border-dochx-purple-light/70 card-hover transition duration-300">
+                    <h3 class="text-2xl font-bold text-dochx-accent mb-2">Ağ ve Altyapı Testi</h3>
+                    <p class="text-gray-300 mb-4">İç ve dış ağ altyapınızın derinlemesine güvenlik incelemesi.</p>
+                    <ul class="text-gray-400 space-y-2 text-sm">
+                        <li>- Güvenlik Duvarı Yapılandırma Analizi</li>
+                        <li>- Kablosuz Ağ Güvenliği</li>
+                        <li>- Fiziksel Erişim Test Simülasyonları</li>
+                    </ul>
+                </div>
+
+                <!-- Hizmet 3: Sosyal Mühendislik Farkındalık Eğitimi -->
+                <div class="bg-dochx-background p-6 rounded-xl shadow-2xl border-2 border-dochx-purple-light/70 card-hover transition duration-300">
+                    <h3 class="text-2xl font-bold text-dochx-accent mb-2">Sosyal Mühendislik Eğitimi</h3>
+                    <p class="text-gray-300 mb-4">En büyük zafiyet olan insan faktörünü güçlendirme çalışmaları.</p>
+                    <ul class="text-gray-400 space-y-2 text-sm">
+                        <li>- Oltalama (Phishing) Simülasyonları</li>
+                        <li>- Farkındalık Seminerleri</li>
+                        <li>- Çalışanlara Özel Güvenlik Protokolleri</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Etik Kuralımız (Code of Ethics) Section - Crucial for the theme -->
+    <section id="etik" class="py-16 md:py-24 bg-dochx-background">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-dochx-purple-light mb-4 border-b-2 border-dochx-accent/50 inline-block pb-1">
+                    DOCHX Etik Kuralı
+                </h2>
+                <p class="text-dochx-accent text-2xl font-semibold">
+                    "Yetkilendirme Olmadan Asla"
+                </p>
+                <p class="text-gray-400 text-lg mt-4">
+                    Tüm operasyonlarımızda sarsılmaz etik standartlara bağlıyız. Bu, bizim varlık nedenimizdir.
+                </p>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-dochx-purple-dark/50 p-5 rounded-lg shadow-xl flex items-start space-x-4">
+                    <span class="text-3xl text-dochx-accent font-bold">1.</span>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">Yasal Uyumluluk</h3>
+                        <p class="text-gray-300">Tüm çalışmalarımızda yerel ve uluslararası yasalara harfiyen uyarız. Yetkisiz erişim, veri çalma veya hasar verme eylemleri DOCHX felsefesine tamamen aykırıdır.</p>
+                    </div>
+                </div>
+
+                <div class="bg-dochx-purple-dark/50 p-5 rounded-lg shadow-xl flex items-start space-x-4">
+                    <span class="text-3xl text-dochx-accent font-bold">2.</span>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">Veri Gizliliği</h3>
+                        <p class="text-gray-300">Müşteri verilerine erişimimiz tamamen sözleşme kapsamında olup, tüm bilgiler mutlak gizlilik içinde tutulur ve üçüncü şahıslarla asla paylaşılmaz.</p>
+                    </div>
+                </div>
+
+                <div class="bg-dochx-purple-dark/50 p-5 rounded-lg shadow-xl flex items-start space-x-4">
+                    <span class="text-3xl text-dochx-accent font-bold">3.</span>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">Profesyonel Raporlama</h3>
+                        <p class="text-gray-300">Bulunan tüm zafiyetler, sadece müşteriye ve yetkili kişilere, sorunun çözülmesine yönelik detaylı adımlar ile birlikte raporlanır. Asla kamuya ifşa edilmez.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim (Contact) Section -->
+    <section id="iletisim" class="py-16 md:py-24 bg-dochx-purple-dark/20 border-t border-dochx-purple-light/20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-dochx-purple-light mb-4 border-b-2 border-dochx-accent/50 inline-block pb-1">
+                    Bizimle İletişime Geçin
+                </h2>
+                <p class="text-gray-400 text-xl">
+                    Dijital güvenliğinizi etik uzmanlara emanet etmek için bugün bize ulaşın.
+                </p>
+            </div>
+            
+            <form class="space-y-6 bg-dochx-background p-8 rounded-xl shadow-2xl border border-dochx-purple-light/50">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Adınız / Kurumunuz</label>
+                    <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg bg-gray-800 text-white border border-dochx-purple-dark focus:border-dochx-purple-light focus:ring focus:ring-dochx-purple-light/30 outline-none transition duration-150" placeholder="Tam Adınız veya Şirket Adınız" required>
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-300 mb-1">E-posta Adresiniz</label>
+                    <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg bg-gray-800 text-white border border-dochx-purple-dark focus:border-dochx-purple-light focus:ring focus:ring-dochx-purple-light/30 outline-none transition duration-150" placeholder="example@domain.com" required>
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-300 mb-1">Mesajınız</label>
+                    <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg bg-gray-800 text-white border border-dochx-purple-dark focus:border-dochx-purple-light focus:ring focus:ring-dochx-purple-light/30 outline-none transition duration-150" placeholder="Hangi konuda destek almak istediğinizi belirtiniz..." required></textarea>
+                </div>
+                <button type="submit" class="w-full bg-dochx-purple-light text-white text-lg font-bold py-3 rounded-lg hover:bg-dochx-purple-dark transition duration-300 shadow-lg shadow-dochx-purple-light/50 transform hover:scale-[1.01]">
+                    Mesaj Gönder
+                </button>
+                <div id="contact-message" class="text-center text-dochx-accent pt-4 hidden">Mesajınız başarıyla iletildi! En kısa sürede size geri dönüş yapacağız.</div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dochx-background border-t border-dochx-purple-light/20 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-dochx-purple-light text-lg mb-2">&copy; 2024 DOCHX. Tüm Hakları Saklıdır.</p>
+            <p class="text-gray-500 text-sm">Etik Hacking ve Siber Güvenlik Çözümleri.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#etik" class="text-dochx-accent hover:text-white transition duration-200 text-sm">Etik İlkelerimiz</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="text-dochx-accent hover:text-white transition duration-200 text-sm">KVKK Politikası</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JS for form submission feedback (Prevents actual submission) -->
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const messageDiv = document.getElementById('contact-message');
+            messageDiv.classList.remove('hidden');
+            // Formu temizle (isteğe bağlı)
+            e.target.reset();
+            // 5 saniye sonra mesajı gizle
+            setTimeout(() => {
+                messageDiv.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
